@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent NEWS — Tự động hóa bản tin video</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.75rem; color: var(--accent); }
+    header p { color: var(--muted); margin-top: 0.25rem; }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { font-size: 1.15rem; margin-bottom: 0.75rem; color: #fff; }
+    ul { padding-left: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.35rem; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .links { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Agent NEWS</h1>
+    <p>Công cụ tự động tạo và đăng bản tin video ngắn</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Giới thiệu</h2>
+      <p style="color: var(--muted);">
+        <strong>Agent NEWS</strong> là ứng dụng desktop chạy trên máy tính cá nhân,
+        giúp biên tập tin tức theo ngành nghề, tạo video dọc 9:16 và đăng lên
+        TikTok, Facebook Reels và YouTube Shorts thông qua API chính thức —
+        chỉ với sự cho phép của chủ tài khoản.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Tính năng chính</h2>
+      <ul>
+        <li>Đọc bài báo từ URL hoặc quét RSS theo ngành</li>
+        <li>AI viết kịch bản video (Ollama / LLM local)</li>
+        <li>Tổng hợp giọng đọc tiếng Việt (VieNeu-TTS)</li>
+        <li>Render video bằng Remotion</li>
+        <li>Đăng bài lên mạng xã hội qua API đã được ủy quyền</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Phạm vi sử dụng</h2>
+      <p style="color: var(--muted);">
+        Ứng dụng dành cho <strong>sử dụng cá nhân / nội bộ</strong> bởi chủ sở hữu
+        tài khoản mạng xã hội. Không phải dịch vụ công cộng đa người dùng.
+        Dữ liệu và token API được lưu trên máy người dùng, không trên máy chủ tập trung.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Agent NEWS</p>
+    <div class="links">
+      <a href="terms.html">Điều khoản sử dụng</a>
+      <a href="privacy.html">Chính sách bảo mật</a>
+    </div>
+  </footer>
+</body>
+</html>
